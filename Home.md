@@ -29,6 +29,7 @@ The entire build is based on the LIM from a BMW i3. This along with the rest of 
 * How to prevent Chademo connector from getting 400V while charging via CCS? Extra contactors most likely, NC variant?
 * How to switch between CCS/Chademo mode? Automatically via CAN? Or a physical switch labelled Chademo/CCS that the user flips before charging? The latter will make it easier to wire everything up AND save power since we then don't need to power the BMW LIM module unnecessarily.
 * The CAN-bridge needs to be connected to the LIM (Can #1), and also to the QC-CAN on the LEAF (CAN #2). We **might** also need to poll EV-CAN (CAN #3) in order to get more stats from the LEAF battery, since QC-CAN doesn't really supply much details. Luckily the 3-port CAN-bridge is perfect for this.
+* The code from the open source LIM control needs to be ported to the 3-port CAN-bridge and also the LEAF specific bits added
 
 ## Schematic
 
