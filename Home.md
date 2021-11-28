@@ -44,7 +44,13 @@ The firmware is compiled with Atmel Studio 7. The older version from 2020 is rec
 
 Once the Atmel Studio 7 has been installed, you can clone/download the CAN-bridge software from this repository: https://github.com/dalathegreat/Nissan-LEAF-CCS/
 
-Once on your machine, double click the "can-bridge-ccs.cproj" and it opens with Atmel Studio. Press F7 to build.
+Once on your machine, double click the "can-bridge-ccs.cproj" and it opens with Atmel Studio. Press F7 to build. This generates a .hex file in the build directory that can be flashed onto a CAN-bridge
 
 ## Making changes to the software
 All changes are made in the "can-bridge-ccs.c" file. Manipulations to messages happen after the **switch(frame.can_id){ ** line. Generated messages to be sent are handled in the **ISR(TCC0_OVF_vect){** interrupt. Happy programming!
+
+## Flashing the 3-port CAN-bridge
+If you want to simply flash a pre-made .hex file, follow this video: https://youtu.be/eLcNSo2Vn6U?t=170
+Please note that you don't need +12V to power the CAN-bridge, a standard 5V USB cable can also be used when flashing.
+
+If you want to flash directly from Atmel Studio while making code changes, press CTRL+ALT+F5 to start a debugging session, that defaults to flashing the CAN-bridge
