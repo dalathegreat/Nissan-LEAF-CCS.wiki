@@ -35,3 +35,16 @@ The entire build is based on the LIM from a BMW i3. This along with the rest of 
 
 ## Installation videos
 Below are some example integration videos COMING SOON
+
+# CAN-bridge software
+This section contains info on how to contribute/compile the software from scratch for the 3-port CAN-bridge
+
+## Setting up compilation environment [Windows]
+The firmware is compiled with Atmel Studio 7. The older version from 2020 is recommended, since it is less bloated and works with more non-genuine flashing tools. "Atmel Studio v7.0.1931" can be downloaded from here: https://www.microchip.com/en-us/development-tools-tools-and-software/avr-and-sam-downloads-archive
+
+Once the Atmel Studio 7 has been installed, you can clone/download the CAN-bridge software from this repository: https://github.com/dalathegreat/Nissan-LEAF-CCS/
+
+Once on your machine, double click the "can-bridge-ccs.cproj" and it opens with Atmel Studio. Press F7 to build.
+
+## Making changes to the software
+All changes are made in the "can-bridge-ccs.c" file. Manipulations to messages happen after the **switch(frame.can_id){ ** line. Generated messages to be sent are handled in the **ISR(TCC0_OVF_vect){** interrupt. Happy programming!
