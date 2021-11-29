@@ -16,8 +16,9 @@ So not that easy. If it were, some other company would already have made such an
 The entire build is based on the LIM from a BMW i3. This along with the rest of the BMW parts can be purchased from salvage yards to keep cost down. Other parts might be easiest to source new. If you spend some time finding deals, the entire project **should** be possible to complete under 700€. More detailed partlist found here: https://openinverter.org/wiki/BMW_I3_Fast_Charging_LIM_Module#LIM_peripherals
 
 * BMW i3 LIM module (any year will do as long as it is LIM_AC_DCO)
-* BMW i3 CCS Charge port (with lock actuator)
-* BMW Fast charge contactor (TE EVC135 RELAY, SPST-NO, DM (# 2138011-1) )
+* BMW i3 CCS Charge port (with lock actuator for)
+* 2x BMW Fast charge contactors for CCS (TE EVC135 RELAY, SPST-NO, DM (# 2138011-1) )
+* 2x Contactors to stop voltage going to chademo port (PN ?)
 * Muxsan 3-port CAN-bridge (open source design, can be purchased from Muxsan, Dala, etc.)
 * Xmega compatible flashing tool (Atmel AVRisp mkII OR Atmel-ICE)
 * Isolated DC charge inlet voltage sense board (muehlpower https://openinverter.org/forum/viewtopic.php?p=28143#p28143 )
