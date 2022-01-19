@@ -21,7 +21,7 @@ The entire build is based on the LIM from a BMW i3. This along with the rest of 
 * 2x Contactors to stop voltage going to chademo port (PN ?)
 * Muxsan 3-port CAN-bridge (open source design, can be purchased from Muxsan, Dala, etc.)
 * Xmega compatible flashing tool (Atmel AVRisp mkII OR Atmel-ICE)
-* Isolated DC charge inlet voltage sense board (muehlpower https://openinverter.org/forum/viewtopic.php?p=28143#p28143 )
+* Isolated DC charge inlet voltage sense board (EVcreate https://www.evcreate.nl/shop/charging/voltage-sense-board-bmw-i3-lim/)
 * RGB charge indication light (optional https://nl.aliexpress.com/item/4000437597282.html)
 
 ## Open issues
